@@ -21,6 +21,11 @@
 *zip
 *gz
 *html
+*bam*
+*bb
+*bigBed
+*bw
+*bigWig
 
 # Prerequisites
 *.d
